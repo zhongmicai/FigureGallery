@@ -6,7 +6,7 @@
 
 ### 在线浏览
 
-可以直接打开上游维护的 [AgentFigureGallery 在线图库](https://dsadd4.github.io/AgentFigureGallery/)，查看图型示例和视觉参考，不必安装。
+可以直接打开上游维护的 [AgentFigureGallery 在线图库](https://dsadd4.github.io/AgentFigureGallery/)，查看图型示例和视觉参考，不必安装。上游工具源码见 [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery)，完整公开图像参考库见 [AgentFigureGallery Hugging Face Dataset](https://huggingface.co/datasets/dsadd4/AgentFigureGallery)。
 
 仓库也保留了可本地查看的静态展示页和对应缩略图，位于 `spaces/agentfiguregallery-static/`；可直接打开其中的 `index.html`。它是 showcase 快照，交互检索和偏好记录请使用下方本地 CLI 图库。
 
