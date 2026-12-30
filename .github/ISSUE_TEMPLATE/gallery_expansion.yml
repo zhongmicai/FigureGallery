@@ -1,0 +1,39 @@
+name: Gallery Expansion
+description: Suggest a public plotting source or scientific figure category.
+title: "[Gallery]: "
+body:
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public repositories, papers, or galleries
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - Genomics or genetics
+        - Evolution or phylogenetics
+        - Cell or developmental biology
+        - Statistics or general visualization
+        - Other scientific domain
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: What useful figure styles or plot types would this add?
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Source checks
+      options:
+        - label: Sources are public and have visible figures or reproducible code.
+          required: true
+        - label: License and attribution information can be preserved.
+          required: true
+        - label: No private data, credentials, or unpublished work are included.
+          required: true

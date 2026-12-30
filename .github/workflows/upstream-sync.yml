@@ -1,0 +1,64 @@
+name: Check upstream FigureGallery updates
+
+on:
+  schedule:
+    - cron: "17 8 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: upstream-gallery-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out FigureGallery
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check out upstream AgentFigureGallery
+        uses: actions/checkout@v4
+        with:
+          repository: Dsadd4/AgentFigureGallery
+          ref: main
+          path: .upstream
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Sync allowlisted upstream files
+        run: python3 scripts/sync_upstream.py --source .upstream
+
+      - name: Open or update review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          source_sha="$(cat UPSTREAM_SOURCE_COMMIT)"
+          branch="automation/agentfiguregallery-upstream"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add -A
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "Upstream is unchanged."
+            exit 0
+          fi
+
+          git commit -m "Sync AgentFigureGallery upstream ($source_sha)"
+          git push --force origin "HEAD:$branch"
+
+          if ! gh pr list --head "$branch" --state open --json number --jq '.[0].number' | grep -q '[0-9]'; then
+            gh pr create \
+              --base main \
+              --head "$branch" \
+              --title "Review AgentFigureGallery upstream updates" \
+              --body "Monthly upstream sync proposal. Review the diff and CI results before merging. The sync preserves FigureGallery-specific templates/configuration and excludes the upstream preview corpus and personal preference data. Source commit: $source_sha."
+          fi

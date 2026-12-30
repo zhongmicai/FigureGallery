@@ -6,6 +6,7 @@ __pycache__/
 example_multi_panel.pdf
 example_multi_panel.svg
 .venv/
+.upstream/
 venv/
 build/
 dist/

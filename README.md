@@ -60,6 +60,7 @@ agentfiguregallery feedback --figure result.png --verdict approve \
 | [作图工具索引](docs/tools.md) | Python、R、交互式图库、矢量排版和海报 |
 | [Python/R 模板](templates/) | 可复制的出版级多面板模板 |
 | [Agent Gallery 指南](docs/agent-gallery-quickstart.md) | 安装、检索、反馈闭环和图库使用 |
+| [自动更新与社区扩展](docs/AUTOMATIC_UPDATES.md) | 上游审核 PR、CI 和社区图库提案 |
 
 ## 项目结构
 

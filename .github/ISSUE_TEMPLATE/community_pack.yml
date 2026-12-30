@@ -1,0 +1,37 @@
+name: Community Pack
+description: Propose a domain-specific or lab-curated public reference pack.
+title: "[Community Pack]: "
+body:
+  - type: input
+    id: pack_name
+    attributes:
+      label: Pack name
+      placeholder: community-genomics
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Domain, plot types, and intended use
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources and license details
+      description: Include repositories or papers and their applicable licenses.
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Contribution requirements
+      options:
+        - label: Candidates have stable IDs, plot types, and visible previews.
+          required: true
+        - label: Source attribution and license metadata are included.
+          required: true
+        - label: No private paths, tokens, private repositories, or unpublished data are included.
+          required: true
+        - label: Large assets are distributed through a release or manifest, not committed to Git.
+          required: true
