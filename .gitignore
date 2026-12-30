@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Ruserdata
+example_multi_panel.pdf
+example_multi_panel.svg

@@ -1,0 +1,35 @@
+{
+  "okabe_ito": [
+    "#E69F00",
+    "#56B4E9",
+    "#009E73",
+    "#F0E442",
+    "#0072B2",
+    "#D55E00",
+    "#CC79A7",
+    "#000000"
+  ],
+  "paul_tol_bright": [
+    "#4477AA",
+    "#EE6677",
+    "#228833",
+    "#CCBB44",
+    "#66CCEE",
+    "#AA3377",
+    "#BBBBBB"
+  ],
+  "blue_orange": [
+    "#2166AC",
+    "#67A9CF",
+    "#D1E5F0",
+    "#FDDBC7",
+    "#EF8A62",
+    "#B2182B"
+  ],
+  "scientific_continuous": {
+    "batlow": "batlow",
+    "vik": "vik",
+    "roma": "roma",
+    "oslo": "oslo"
+  }
+}
