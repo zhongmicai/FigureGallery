@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AgentFigureGallery is a self-evolving visual taste memory and scientific plotting reference gallery for Claude Code, Codex, Cursor, Antigravity, and other coding agents."
+    />
+    <meta property="og:title" content="AgentFigureGallery — Self-Evolving Visual Taste Memory" />
+    <meta property="og:description" content="16k+ Nature-style scientific figure references, self-evolving taste tokens, and automated post-render inspection for coding agents." />
+    <meta property="og:image" content="https://dsadd4.github.io/AgentFigureGallery/assets/agentfiguregallery-social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dsadd4.github.io/AgentFigureGallery/assets/agentfiguregallery-social-preview.png" />
+    <title>AgentFigureGallery — Self-Evolving Visual Taste Memory</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="https://github.com/Dsadd4/AgentFigureGallery" target="_blank" rel="noreferrer">
+        <span class="brand-badge">AFG</span>
+        <span>AgentFigureGallery</span>
+        <span class="ver-pill">v0.3.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#evolution">Self-Evolution</a>
+        <a href="#install">Quick Install</a>
+        <a href="https://github.com/Dsadd4/AgentFigureGallery" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/Dsadd4/AgentFigureGallery/blob/main/README.zh-CN.md" target="_blank" rel="noreferrer">简体中文</a>
+        <a href="https://huggingface.co/datasets/dsadd4/AgentFigureGallery" target="_blank" rel="noreferrer">16k Dataset</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">Self-Evolving Visual Taste Memory for Plotting Agents</p>
+          <h1>Your scientific plotting agent gets sharper with every figure you make.</h1>
+          <p class="hero-text">
+            Built on <strong>16,341 visual figure references</strong> primarily from <em>Nature</em> and sister journals, AgentFigureGallery learns from every like, rejection, and post-plot verdict to continuously evolve your personal <code>LIVING_STYLE_GUIDE.md</code>. <strong class="hero-belief">I believe that when intelligence grows strong enough, intricate algorithms and hand-crafted frameworks may no longer matter &mdash; yet curated resources and human preference remain the necessary conditions for AI recursive self-evolution and improvement.</strong>
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/Dsadd4/AgentFigureGallery" target="_blank" rel="noreferrer">Star on GitHub</a>
+            <a class="button secondary" href="#install">Install in 1 Command</a>
+            <a class="button ghost" href="https://github.com/Dsadd4/AgentFigureGallery/blob/main/examples/self_evolution_showcase/README.md" target="_blank" rel="noreferrer">Reproduce Iteration 3 Sample</a>
+          </div>
+        </div>
+
+        <div class="stage-showcase">
+          <div class="stage-bar">
+            <div class="stage-tabs" role="tablist">
+              <button type="button" role="tab" aria-selected="true" class="stage-tab active" data-view="hero">3-Iteration Evolution</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="spatial">Spatial Omics (2+3)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="neuro">Neuroscience (1+3)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="physics">Quantum Physics (Hero-Left)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="genomics">Genomics (2&times;2)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="ml">ML Scaling (2&times;2)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="chemistry">Catalysis (2&times;2)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="plate">Immunology (6-Panel)</button>
+              <button type="button" role="tab" aria-selected="false" class="stage-tab" data-view="structbio">Structural Bio</button>
+            </div>
+            <span class="stage-caption">100% synthetic &middot; click figure to zoom</span>
+          </div>
+          <div class="stage-prompt" aria-live="polite">
+            <span class="stage-prompt-label" id="stagePromptLabel">Evolution Trace</span>
+            <span id="stagePromptText">Same synthetic dataset across 3 preference iterations (Prompt-only &rarr; Iteration 1 reference-guided &rarr; Iteration 3 styled by ~/.agentfiguregallery/LIVING_STYLE_GUIDE.md). Reproducible script in examples/self_evolution_showcase/.</span>
+          </div>
+          <figure class="hero-media" id="stageMedia">
+            <img
+              class="stage-img active"
+              data-view="hero"
+              src="assets/thumbs/showcase_evolution_hero.webp"
+              data-full="assets/showcase_evolution_hero.png"
+              fetchpriority="high"
+              decoding="async"
+              alt="Evolution from Prompt-only plot to Iteration 1 reference-guided plot to Iteration 3 taste-evolved 6-panel Nature-caliber figure"
+            />
+            <img class="stage-img" data-view="spatial" data-src="assets/thumbs/showcase_layout_spatial.webp" data-full="assets/showcase_layout_spatial.png?v=4" decoding="async" alt="Verified blind-run spatial transcriptomics 2+3 magazine plate" />
+            <img class="stage-img" data-view="neuro" data-src="assets/thumbs/showcase_layout_neuro.webp" data-full="assets/showcase_layout_neuro.png?v=4" decoding="async" alt="Verified blind-run neuroscience 1+3 layout" />
+            <img class="stage-img" data-view="physics" data-src="assets/thumbs/showcase_layout_physics.webp" data-full="assets/showcase_layout_physics.png?v=4" decoding="async" alt="Verified blind-run quantum physics Hero-Left + 3 stacked sidebar layout" />
+            <img class="stage-img" data-view="genomics" data-src="assets/thumbs/showcase_layout_genomics.webp" data-full="assets/showcase_layout_genomics.png?v=4" decoding="async" alt="Verified blind-run genomics 2x2 plate" />
+            <img class="stage-img" data-view="ml" data-src="assets/thumbs/showcase_layout_ml.webp" data-full="assets/showcase_layout_ml.png?v=4" decoding="async" alt="Verified blind-run ML scaling 2x2 plate" />
+            <img class="stage-img" data-view="chemistry" data-src="assets/thumbs/showcase_layout_chemistry.webp" data-full="assets/showcase_layout_chemistry.png?v=4" decoding="async" alt="Verified blind-run electrocatalysis 2x2 plate" />
+            <img class="stage-img" data-view="plate" data-src="assets/thumbs/showcase_iter3_nature_plate.webp" data-full="assets/showcase_iter3_nature_plate.png" decoding="async" alt="Full-resolution Iteration 3 Nature-caliber 6-panel synthetic figure" />
+            <img class="stage-img" data-view="structbio" data-src="assets/thumbs/showcase_layout_structbio.webp" data-full="assets/showcase_layout_structbio.png" decoding="async" alt="Structural biology and protein engineering reference plate" />
+            <div class="stage-loader" aria-hidden="true">Loading figure preview&hellip;</div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Project scale">
+        <div>
+          <strong>16,341</strong>
+          <span>public visual references</span>
+        </div>
+        <div>
+          <strong>4-Layer</strong>
+          <span>self-evolving taste loop</span>
+        </div>
+        <div>
+          <strong>7 Agents</strong>
+          <span>Claude, Codex, Cursor, Antigravity&hellip;</span>
+        </div>
+        <div>
+          <strong>Git-Safe</strong>
+          <span>~/.agentfiguregallery/ memory</span>
+        </div>
+      </section>
+
+      <section id="evolution" class="loop-section">
+        <div class="section-head">
+          <p class="eyebrow">Continuous Self-Evolution</p>
+          <h2>How your agent learns your exact publication taste</h2>
+          <p>
+            Preferences are no longer static single-ID bookmarks. Every interaction updates an online taste profile outside Git so unseen candidates re-rank automatically and your agent never repeats rejected styles.
+          </p>
+        </div>
+        <div class="loop-grid">
+          <article class="loop-card">
+            <span class="step-num">01</span>
+            <h3>Facet + Visual Filtering</h3>
+            <p>Separates chart grammar, modality, task, and layout while stripping low-quality and cross-category noise automatically.</p>
+          </article>
+          <article class="loop-card">
+            <span class="step-num">02</span>
+            <h3>Online Taste Generalization</h3>
+            <p>Likes, rejects, and one-click reason tags update source, facet, and visual-signature centroids to re-rank all 16k+ unseen candidates.</p>
+          </article>
+          <article class="loop-card">
+            <span class="step-num">03</span>
+            <h3>Living Style Guide (Iteration N)</h3>
+            <p>Auto-distills preferences into <code>~/.agentfiguregallery/LIVING_STYLE_GUIDE.md</code>, linked directly into every exported bundle.</p>
+          </article>
+          <article class="loop-card">
+            <span class="step-num">04</span>
+            <h3>Post-Plot Feedback Loop</h3>
+            <p><code>feedback --verdict approve</code> builds your personal Gold Anchor Gallery; <code>revise</code> locks anti-patterns permanently (<code>Iteration +1</code>).</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="install" class="install-section">
+        <div class="section-head">
+          <p class="eyebrow">Zero-Friction Onboarding</p>
+          <h2>One-command install across 7 coding agents</h2>
+          <p>
+            Pick your agent below. Personal taste memory is stored in <code>~/.agentfiguregallery/</code>, shared across projects and safe across updates.
+          </p>
+        </div>
+
+        <div class="agent-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" class="agent-tab active" data-agent="all">Auto-Detect All</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="claude-code">Claude Code</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="codex">Codex</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="cursor">Cursor</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="antigravity">Antigravity</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="gemini-cli">Gemini CLI</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="opencode">OpenCode</button>
+          <button type="button" role="tab" aria-selected="false" class="agent-tab" data-agent="windsurf">Windsurf</button>
+        </div>
+
+        <div class="code-box">
+          <div class="code-box-head">
+            <span id="cmdLabel">Bootstrap + auto-detect all installed coding agents</span>
+            <button type="button" id="copyBtn" class="copy-btn">Copy</button>
+          </div>
+          <pre><code id="installCmd">curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | bash</code></pre>
+        </div>
+
+        <div class="sub-commands">
+          <div>
+            <strong>First 3-minute local run</strong>
+            <pre><code>~/AgentFigureGallery/.venv/bin/agentfiguregallery first-run --open</code></pre>
+          </div>
+          <div>
+            <strong>Full 16k+ pool (restricted network / China fallback)</strong>
+            <pre><code>agentfiguregallery setup --pack full-public --mirror github-api</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-showcase">
+        <div class="section-copy">
+          <p class="eyebrow">Human-in-the-Loop UI</p>
+          <h2>Browse, tag, and watch your taste profile evolve live</h2>
+          <p>
+            The local gallery displays an Evolution Bar, one-click reason tags, Taste Match scores on unseen candidates, and a live drawer for your <code>LIVING_STYLE_GUIDE.md</code>.
+          </p>
+        </div>
+        <figure class="media-frame">
+          <img src="assets/agentfiguregallery-demo.gif" alt="AgentFigureGallery browser workflow demo" />
+        </figure>
+      </section>
+
+      <section class="split-showcase">
+        <figure class="chart-frame">
+          <img src="assets/agentfiguregallery-scale-overview.png" alt="AgentFigureGallery candidate counts by plot type" />
+        </figure>
+        <div class="section-copy">
+          <p class="eyebrow">Reference Coverage</p>
+          <h2>16,341 candidates across 10 scientific plot types</h2>
+          <p>
+            Covers embeddings, spatial omics maps, clustered heatmaps, distribution violins, microscopy evidence, method benchmarks, and composite multi-panel plates.
+          </p>
+        </div>
+      </section>
+
+      <section class="examples">
+        <div class="section-head">
+          <p class="eyebrow">Layout Diversity &middot; Zero Template Lock-In</p>
+          <h2>Four distinct publication layouts &mdash; click any plate to zoom</h2>
+        </div>
+        <div class="example-grid">
+          <article>
+            <img
+              src="assets/thumbs/showcase_layout_spatial.webp"
+              data-full="assets/showcase_layout_spatial.png?v=4"
+              loading="lazy"
+              decoding="async"
+              class="zoomable-card"
+              alt="Spatial transcriptomics 2+3 magazine plate"
+            />
+            <h3>2+3 Asymmetric Magazine Grid (Spatial Omics)</h3>
+            <p>Verified blind run &middot; 5 panels, ROI-to-network zoom, 3 inspect rounds, 0 FIX / 0 WARN</p>
+          </article>
+          <article>
+            <img
+              src="assets/thumbs/showcase_layout_neuro.webp"
+              data-full="assets/showcase_layout_neuro.png?v=4"
+              loading="lazy"
+              decoding="async"
+              class="zoomable-card"
+              alt="Neuroscience 1+3 top-banner layout"
+            />
+            <h3>1+3 Full-Width Top Banner (Neuroscience)</h3>
+            <p>Verified blind run &middot; wide spike raster/PSTH + spectrogram, trajectories &amp; connectome</p>
+          </article>
+          <article>
+            <img
+              src="assets/thumbs/showcase_layout_physics.webp"
+              data-full="assets/showcase_layout_physics.png?v=4"
+              loading="lazy"
+              decoding="async"
+              class="zoomable-card"
+              alt="Quantum physics Hero-Left + 3 stacked sidebar layout"
+            />
+            <h3>Hero-Left + 3 Stacked Sidebar (Quantum Physics)</h3>
+            <p>Verified blind run &middot; full-height superconducting phase diagram + ROC, composition &amp; slopegraph</p>
+          </article>
+          <article>
+            <img
+              src="assets/thumbs/showcase_iter3_nature_plate.webp"
+              data-full="assets/showcase_iter3_nature_plate.png"
+              loading="lazy"
+              decoding="async"
+              class="zoomable-card"
+              alt="Immunology 6-panel composite plate"
+            />
+            <h3>6-Panel Multi-Row Composite (Immunology)</h3>
+            <p>Iteration 3 reference plate &middot; UMAP zoom, alluvial flow, dot matrix, half-violin &amp; cohort heatmap</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>MIT Licensed &middot; Created by <strong>Yifan Li (Dsadd4)</strong> &middot; <a href="https://github.com/Dsadd4/AgentFigureGallery" target="_blank" rel="noreferrer">Dsadd4/AgentFigureGallery</a></p>
+    </footer>
+
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Full resolution preview">
+      <button type="button" id="closeLightbox" class="lightbox-close">Close (Esc)</button>
+      <img id="lightboxImg" alt="Full resolution figure preview" />
+    </div>
+
+    <script>
+      const stageMedia = document.getElementById("stageMedia");
+      const stageImgs = new Map();
+      document.querySelectorAll(".stage-img").forEach((img) => {
+        stageImgs.set(img.dataset.view, img);
+      });
+      const stagePromptLabel = document.getElementById("stagePromptLabel");
+      const stagePromptText = document.getElementById("stagePromptText");
+      const stageTabs = document.querySelectorAll(".stage-tab");
+      const VIEWS = {
+        hero: {
+          label: "Evolution Trace",
+          prompt: "Same synthetic dataset across 3 preference iterations (Prompt-only → Iteration 1 reference-guided → Iteration 3 styled by ~/.agentfiguregallery/LIVING_STYLE_GUIDE.md). Reproducible script in examples/self_evolution_showcase/.",
+        },
+        spatial: {
+          label: "Verified Blind Run · 3 inspect rounds",
+          prompt: "Verbatim prompt (raw 6 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 6 CSVs in data/ and build a Nature-style 5-panel spatial transcriptomics figure in an asymmetric 2+3 layout (top 62%/38%: 1,400-cell tissue map with ROI + zoomed L–R adjacency network; bottom 3 panels: boundary gradients, Moran’s I screen, 5×5 niche enrichment Z-score matrix). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        neuro: {
+          label: "Verified Blind Run · 2 inspect rounds",
+          prompt: "Verbatim prompt (raw 4 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 4 CSVs in data/ and build a Nature-style 1+3 electrophysiology figure (top full-width Go vs No-Go spike raster + overlaid PSTH; bottom 3 columns: LFP wavelet spectrogram, latent decision trajectories, 8-region circular connectome). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        physics: {
+          label: "Verified Blind Run · 3 inspect rounds",
+          prompt: "Verbatim prompt (raw 4 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 4 CSVs in data/ and build an asymmetric Hero-Left + 3 stacked right sidebar quantum physics figure (full-height 2D superconducting phase diagram on the left; classifier ROC, stacked phase volume composition bars, and paired annealing Tc slopegraph on the right). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        genomics: {
+          label: "Verified Blind Run · 2 inspect rounds",
+          prompt: "Verbatim prompt (raw 4 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 4 CSVs in data/ and build a Nature-style 4-panel genomics figure (genome-wide Manhattan scan, pathway polar radar, 3-stratum Kaplan-Meier survival curves with bottom number-at-risk table, and differential expression volcano). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        ml: {
+          label: "Verified Blind Run · 4 inspect rounds",
+          prompt: "Verbatim prompt (raw 4 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 4 CSVs in data/ and build a Nature-style 4-panel LLM scaling & interpretability figure (IsoFLOPs contours, layer×head attention heatmap, calibration reliability curve, and inference latency-accuracy Pareto frontier). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        chemistry: {
+          label: "Verified Blind Run · 2 inspect rounds",
+          prompt: "Verbatim prompt (raw 4 CSVs → 0 manual edits, 0 FIX / 0 WARN): “Read the 4 CSVs in data/ and build a Nature-style 4-panel electrocatalysis figure (DFT free-energy pathway, stacked offset operando Raman spectra, 2D Sabatier activity volcano, and 100-hour dual-axis electrolysis stability). Run agentfiguregallery inspect until clean and export 300 DPI PNG + PDF.”",
+        },
+        plate: {
+          label: "Reference Plate · Iter 3",
+          prompt: "Iteration 3 multi-panel immunology reference plate built with FigureCanvas + taste_tokens.json (6 distinct grammars, 2 zoom insets, cohort annotated heatmap; reproducible in examples/self_evolution_showcase/).",
+        },
+        structbio: {
+          label: "Reference Plate",
+          prompt: "Structural biology & protein engineering reference plate built with FigureCanvas + taste_tokens.json + inspect (PAE error matrix, 20×26 DMS heatmap, pLDDT/secondary-structure track, ΔΔG Pareto frontier; 0 FIX / 0 WARN).",
+        },
+      };
+
+      function warmImage(viewKey) {
+        const img = stageImgs.get(viewKey);
+        if (!img) return null;
+        if (!img.getAttribute("src") && img.dataset.src) {
+          img.src = img.dataset.src;
+          if (img.decode) img.decode().catch(() => {});
+        }
+        return img;
+      }
+
+      // Preload & pre-decode all 8 other WebP previews (~1.1 MB total) right after first paint
+      const preloadAll = () => {
+        stageImgs.forEach((_, key) => {
+          if (key !== "hero") warmImage(key);
+        });
+      };
+      if (document.readyState === "complete") {
+        setTimeout(preloadAll, 120);
+      } else {
+        window.addEventListener("load", () => setTimeout(preloadAll, 120), { once: true });
+      }
+
+      let activeView = "hero";
+      stageTabs.forEach((btn) => {
+        btn.addEventListener("pointerenter", () => warmImage(btn.dataset.view), { passive: true });
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.view;
+          activeView = key;
+          stageTabs.forEach((b) => {
+            b.classList.remove("active");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("active");
+          btn.setAttribute("aria-selected", "true");
+
+          const v = VIEWS[key];
+          stagePromptLabel.textContent = v.label;
+          stagePromptText.textContent = v.prompt;
+
+          const targetImg = warmImage(key);
+          stageImgs.forEach((im, k) => im.classList.toggle("active", k === key));
+          if (targetImg && (!targetImg.complete || targetImg.naturalWidth === 0)) {
+            stageMedia.classList.add("is-loading");
+            const done = () => {
+              if (activeView === key) stageMedia.classList.remove("is-loading");
+            };
+            targetImg.addEventListener("load", done, { once: true });
+            targetImg.addEventListener("error", done, { once: true });
+          } else {
+            stageMedia.classList.remove("is-loading");
+          }
+        });
+      });
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      function openLightbox(previewSrc, fullSrc, altText) {
+        lightboxImg.alt = altText || "Full resolution figure preview";
+        lightboxImg.src = previewSrc;
+        lightbox.classList.remove("hidden");
+        if (fullSrc && fullSrc !== previewSrc) {
+          const hi = new Image();
+          hi.onload = () => {
+            if (!lightbox.classList.contains("hidden") && lightboxImg.src.endsWith(previewSrc.replace(/^\.?\//, ""))) {
+              lightboxImg.src = fullSrc;
+            }
+          };
+          hi.src = fullSrc;
+        }
+      }
+      stageImgs.forEach((img) => {
+        img.addEventListener("click", () => openLightbox(img.src, img.dataset.full, img.alt));
+      });
+      document.querySelectorAll(".zoomable-card").forEach((img) => {
+        img.addEventListener("click", () => openLightbox(img.src, img.dataset.full, img.alt));
+      });
+      const closeBox = () => lightbox.classList.add("hidden");
+      document.getElementById("closeLightbox").addEventListener("click", closeBox);
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeBox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeBox();
+      });
+
+      const COMMANDS = {
+        all: {
+          label: "Bootstrap + auto-detect all installed coding agents",
+          cmd: "curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | bash",
+        },
+        "claude-code": {
+          label: "Install personal skill for Claude Code (~/.claude/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="claude-code" bash',
+        },
+        codex: {
+          label: "Install personal skill for Codex (~/.codex/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="codex" bash',
+        },
+        cursor: {
+          label: "Install skill + optional project rule for Cursor",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="cursor" bash',
+        },
+        antigravity: {
+          label: "Install personal skill for Antigravity (~/.gemini/config/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="antigravity" bash',
+        },
+        "gemini-cli": {
+          label: "Install personal skill for Gemini CLI (~/.gemini/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="gemini-cli" bash',
+        },
+        opencode: {
+          label: "Install personal skill for OpenCode (~/.config/opencode/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="opencode" bash',
+        },
+        windsurf: {
+          label: "Install personal skill for Windsurf (~/.codeium/windsurf/skills)",
+          cmd: 'curl -fsSL https://raw.githubusercontent.com/Dsadd4/AgentFigureGallery/main/scripts/install.sh | env AFG_AGENT_TARGETS="windsurf" bash',
+        },
+      };
+      const cmdLabel = document.getElementById("cmdLabel");
+      const installCmd = document.getElementById("installCmd");
+      const copyBtn = document.getElementById("copyBtn");
+      document.querySelectorAll(".agent-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".agent-tab").forEach((b) => {
+            b.classList.remove("active");
+            b.setAttribute("aria-selected", "false");
+          });
+          btn.classList.add("active");
+          btn.setAttribute("aria-selected", "true");
+          const item = COMMANDS[btn.dataset.agent];
+          cmdLabel.textContent = item.label;
+          installCmd.textContent = item.cmd;
+          copyBtn.textContent = "Copy";
+        });
+      });
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(installCmd.textContent);
+          copyBtn.textContent = "Copied";
+          setTimeout(() => (copyBtn.textContent = "Copy"), 1600);
+        } catch {
+          copyBtn.textContent = "Select text";
+        }
+      });
+    </script>
+  </body>
+</html>
